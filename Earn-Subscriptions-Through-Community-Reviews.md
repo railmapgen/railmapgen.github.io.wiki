@@ -4,7 +4,7 @@ Event date: Now - 31st August 2025
 
 | Repo | Guidelines | Points |
 |---|---|---|
-| Palette | TBC | 2 points per issue |
+| Palette | [Review Guidelines](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines) | 2 points per issue |
 | RMG Templates | [Review Guidelines](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 points per issue |
 | RMP Gallery | TBC | 6 points per issue |
 
