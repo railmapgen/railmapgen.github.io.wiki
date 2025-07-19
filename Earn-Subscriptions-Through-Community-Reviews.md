@@ -27,3 +27,6 @@ Event date: Now - 31st August 2025
 1. 閣下可能需要連線至網際網絡以使用拉取請求中的「審核連結」。
 1. 每個議題需要**最多3個**社群審核。超出限額的審核結果將不會計算在閣下的進度中。
 1. 始終審核最早上載的未完成審核的議題。我們按先到先得的原則以保證公平性。
+
+
+_The Rail Map Toolkit team reserve all rights of the event._
