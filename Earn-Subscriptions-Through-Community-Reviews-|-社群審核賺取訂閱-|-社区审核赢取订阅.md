@@ -1,3 +1,5 @@
+Event date: Now - 31st August 2025
+
 | Repo | Guidelines | Points |
 |---|---|---|
 | Palette | TBC | TBC |
