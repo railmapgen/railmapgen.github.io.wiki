@@ -1,3 +1,5 @@
+# Earn Subscriptions Through Community Reviews | 社群審核賺取訂閱 | 社区审核赢取订阅
+
 Event date: Now - 31st August 2025
 
 | Repo | Guidelines | Points |
