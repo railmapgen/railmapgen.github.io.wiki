@@ -33,7 +33,7 @@ Event date: Now - 31st August 2025
 
 ## 报名
 
-1. 使用您的 GitHub 账号在[这个议题](https://github.com/railmapgen/railmapgen.github.io/issues/241)下回复以下内容，仅所有开头的狂都被选中或勾上才视为有效的报名。
+1. 使用您的 GitHub 账号在[这个议题](https://github.com/railmapgen/railmapgen.github.io/issues/241)下回复以下内容，仅所有开头的框都被选中或勾上才视为有效的报名。
   ```
 [] 我理解并同意积分没有任何实际价值，仅能兑换奖励，不能折换成现金或任何其他东西。
 [] 我理解并同意不会在提交后再次编辑审核结果。
@@ -55,7 +55,7 @@ Event date: Now - 31st August 2025
 10. 错误的审核结果会导致同样数量但是符号为负的积分累加。
 11. 对于所有不确定的审核结果，可以在 [Community Reviews - Guidelines](https://github.com/railmapgen/railmapgen.github.io/issues/242) 中提问。
 
-## 提交信息
+## 复核
 
 1. 在2025年10月7日23点59分（东八区）前，整理所有审核的议题链接、结果和应获得的积分到 [Community Reviews - Report](Community Reviews - Report)
 2. 以及您想兑换的奖励，按优先级排序，一个一行。我们会自动挑选优先级高的发放，跳过不满足剩余积分的项目，直至队尾。
