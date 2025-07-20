@@ -35,7 +35,7 @@ Event date: Now - 31st August 2025
 
 1. 使用您的 GitHub 账号在[这个议题](https://github.com/railmapgen/railmapgen.github.io/issues/241)下回复以下内容，仅所有开头的框都被选中或勾上才视为有效的报名。
   ```
-@您的用户名 报名参加 社区审核赢取订阅 活动，并认可以下内容
+@您的用户名 报名参加`社区审核赢取订阅`活动，并认可以下内容
 
 [] 我理解并同意积分没有任何实际价值，仅能兑换奖励，不能折换成现金或任何其他东西。
 [] 我理解并同意不会在提交后再次编辑审核结果。
@@ -50,7 +50,7 @@ Event date: Now - 31st August 2025
 2. [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue%20state%3Aopen%20label%3Aresources)
 3. [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue%20state%3Aopen%20label%3Aresources%20-label%3Ahold)
 5. 每个议题需要没有来自 [@wongchito](https://github.com/wongchito) [@thekingofcity](https://github.com/thekingofcity) [@langonginc](https://github.com/langonginc) [@28yfang](https://github.com/28yfang) [@linchen1965](https://github.com/linchen1965) [@Swiftiecott](https://github.com/Swiftiecott) [@Windows-Taskmgr](https://github.com/Windows-Taskmgr) 的回复才可以被当作有效的议题交给您进行审核。
-6. 只要有效的议题少于两个来自已报名成功用户的审核结果，那么您就可以进行审核并给出审核结果(通过或有错误需要修改)。
+6. 只要有效的议题少于两个来自已报名成功用户的审核结果，那么您就可以进行审核并给出审核结果(**通过**或**有错误需要修改**)。
 7. 当且仅有效的议题有两个来自已报名成功用户的审核结果，但结果不一致，那么您可以进行第三个审核。
 8. 超出数量的审核结果不会被记录到积分中，以首次回复时间为准。
 9. 请不要使用编辑功能，这会覆盖之前的内容增加复核的工作量。
