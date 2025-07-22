@@ -31,9 +31,9 @@
     ```
     @您的用户名 报名参加“社区审核赢取订阅”活动，并认可以下内容：
 
-    [ ] 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
-    [ ] 我理解并同意，在提交审核结果后不会再次进行编辑。
-    [ ] 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
+    - [ ] 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
+    - [ ] 我理解并同意，在提交审核结果后不会再次进行编辑。
+    - [ ] 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
     ```
 2.  等待 `@wongchito`, `@thekingofcity` 或 `@langonginc` 的回复，以确认您已成功报名。名额有限，先到先得。
 
@@ -96,9 +96,9 @@ _The Rail Map Toolkit 团队保留对本次活动的所有权利。_
     ```
     @您的用戶名 報名參加「社群審核賺取訂閱」活動，並認可以下內容：
 
-    [ ] 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
-    [ ] 我理解並同意，在提交審核結果後不會再次進行編輯。
-    [ ] 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
+    - [ ] 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
+    - [ ] 我理解並同意，在提交審核結果後不會再次進行編輯。
+    - [ ] 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
     ```
 2.  等候 `@wongchito`, `@thekingofcity` 或 `@langonginc` 的回覆，以確認閣下已成功報名。名額有限，先到先得。
 
@@ -161,9 +161,9 @@ _The Rail Map Toolkit 團隊保留對本次活動的所有權利。_
     ```
     @your-username I am registering for the 'Earn Subscriptions Through Community Reviews' event and agree to the following:
 
-    [ ] I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
-    [ ] I understand and agree that I will not edit my review comment after submission.
-    [ ] I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
+    - [ ] I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
+    - [ ] I understand and agree that I will not edit my review comment after submission.
+    - [ ] I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
     ```
 2.  Wait for a reply from `@wongchito`, `@thekingofcity`, or `@langonginc` to confirm your successful registration. Spots are limited and are first-come, first-served.
 
