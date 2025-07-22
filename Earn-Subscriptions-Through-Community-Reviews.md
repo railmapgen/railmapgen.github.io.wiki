@@ -2,9 +2,7 @@
 
 ---
 
-### 简体中文 (Simplified Chinese)
-
-**社区审核赢取订阅**
+### 社区审核赢取订阅**
 
 **活动日期:** 即日起 - 2025年8月31日
 
@@ -69,9 +67,7 @@ _The Rail Map Toolkit 团队保留对本次活动的所有权利。_
 
 ---
 
-### 繁體中文 (Traditional Chinese)
-
-**社群審核賺取訂閱**
+### 社群審核賺取訂閱
 
 **活動日期:** 即日起 - 2025年8月31日
 
@@ -136,9 +132,7 @@ _The Rail Map Toolkit 團隊保留對本次活動的所有權利。_
 
 ---
 
-### English
-
-**Earn Subscriptions Through Community Reviews**
+### Earn Subscriptions Through Community Reviews
 
 **Event date:** Now - 31st August 2025
 
