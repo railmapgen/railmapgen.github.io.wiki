@@ -1,7 +1,3 @@
-# 社区审核赢取订阅 | 社群審核賺取訂閱 | Earn Subscriptions Through Community Reviews
-
----
-
 ### 社区审核赢取订阅
 
 **活动日期:** 即日起 - 2025年8月31日
