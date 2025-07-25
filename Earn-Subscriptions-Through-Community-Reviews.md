@@ -6,11 +6,11 @@ The English version follows.
 
 **活动日期:** 即日起 - 2025年8月31日
 
-| 仓库 (Repo)   | 审核指南 (Guidelines)                                                         | 积分 (Points)          |
+| 仓库 (Repo)   | 审核指南 (Guidelines)                                                          | 积分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
-| Palette       | [审核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)    | 2 分 / 议题 (issue)    |
-| RMG Templates | [审核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines)  | 2 分 / 议题 (issue)    |
-| RMP Gallery   | TBC (待定)                                                                    | 6 分 / 议题 (issue)    |
+| Palette       | [审核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)   | 2 分 / 议题 (issue)    |
+| RMG Templates | [审核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 分 / 议题 (issue)    |
+| RMP Gallery   | [审核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)   | 6 分 / 议题 (issue)    |
 
 *请注意：元数据（Metadata）无效的议题仅计1分。元数据无效包括使用了未列出的参考文献或分类错误等情况。*
 
@@ -71,11 +71,11 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 **活動日期:** 即日起 - 2025年8月31日
 
-| 倉庫 (Repo)   | 審核指南 (Guidelines)                                                         | 積分 (Points)          |
+| 倉庫 (Repo)   | 審核指南 (Guidelines)                                                          | 積分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
-| Palette       | [審核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)    | 2 分 / 議題 (issue)    |
-| RMG Templates | [審核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines)  | 2 分 / 議題 (issue)    |
-| RMP Gallery   | TBC (待定)                                                                    | 6 分 / 議題 (issue)    |
+| Palette       | [審核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)   | 2 分 / 議題 (issue)    |
+| RMG Templates | [審核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 分 / 議題 (issue)    |
+| RMP Gallery   | [審核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)   | 6 分 / 議題 (issue)    |
 
 *請注意：元數據（Metadata）無效的議題僅計1分。元數據無效包括使用了未列出的參考文獻或分類錯誤等情況。*
 
@@ -140,7 +140,7 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 |---------------|-------------------------------------------------------------------------------|--------------------|
 | Palette       | [Review Guidelines](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines) | 2 points per issue |
 | RMG Templates | [Review Guidelines](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 points per issue |
-| RMP Gallery   | TBC                                                                           | 6 points per issue |
+| RMP Gallery   | [Review Guidelines](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines) | 6 points per issue |
 
 *Note that issues with invalid metadata will only be worth one point. Invalid metadata includes non-listed references and/or wrong categories.*
 
