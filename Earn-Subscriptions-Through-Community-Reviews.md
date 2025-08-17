@@ -27,7 +27,9 @@ The English version follows.
 3.  您不能审核自己提交的议题。
 4.  您可能需要连接至互联网，才能打开拉取请求 (Pull Request) 中的“审核链接”。
 5.  每个议题**需要2个社区审核**。若这两个审核结果存在差异，则需要进行第3个审核。超出限额的审核将不会计入您的积分进度。
-6.  请始终优先审核最早发布的、尚未完成审核的议题。我们遵循“先到先得”的原则，以确保公平和效率。
+6.  请始终优先审核最早发布的、尚未完成审核的议题。我们遵循“先到先得”的原则，以确保公平和效率。如同一路线/城市的作品已于更早的议题中审核通过（不论贡献者或社区审核），后续的议题：
+    1. 若与更早的已通过议题理由相同（如某城市的新路线开通），则不应予以审核。即使已开始审核，亦不计入积分。
+    1. 若理由不同（如其他更新），则应予以审核。
 
 ## **报名**
 
@@ -92,7 +94,9 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 3.  閣下不能審核自己提交的議題。
 4.  閣下可能需要連線至網際網路，才能開啟拉取請求 (Pull Request) 中的「審核連結」。
 5.  每個議題**需要2個社群審核**。若這兩個審核結果存在差異，則需要進行第3個審核。超出限額的審核將不會計入閣下的進度。
-6.  請始終優先審核最早發布、且尚未完成審核的議題。我們遵循「先到先得」的原則，以確保公平。
+6.  請始終優先審核最早發布、且尚未完成審核的議題。我們遵循「先到先得」的原則，以確保公平。如同一路線/城市的作品已於更早的議題中審核通過（無論貢獻者或社群審核），後續的議題：
+    1. 若與更早的已通過議題理由相同（如某城市的新路線通車），則不應審核。即使已開始審核，亦不計入積分。
+    1. 若理由不同（如其他更新），則應被審核。
 
 ## **報名**
 
@@ -157,7 +161,9 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 3.  You cannot review your own submitted issues.
 4.  You may need a connection to the internet to open the 'review link' in the Pull Request.
 5.  Each issue **requires 2 community reviews**. If there are any discrepancies between these two reviews, a third review is required. Any reviews beyond this limit will not count towards your progress.
-6.  Always review the oldest un-reviewed issues first. We operate on a first-come, first-served basis to ensure fairness and efficiency.
+6.  Always review the oldest un-reviewed issues first. We operate on a first-come, first-served basis to ensure fairness and efficiency. If a work of a line/city has passed contributor or community review in an earlier issue, for any subsequent issues:
+    1. If the justification is the same as the earlier merged issue (e.g. a new line of a city), these issues should not be reviewed. Even if they are reviewed, they will not count towards your progress.
+    1. If the justification is different (e.g. other updates), these issues should be reviewed.
 
 ## **Registration**
 
