@@ -4,7 +4,7 @@ The English version follows.
 
 # 社区审核赢取订阅
 
-**活动日期:** 即日起 - 2025年8月31日
+**活动日期:** 2025年11月1日 - 2026年5月1日
 
 | 仓库 (Repo)   | 审核指南 (Guidelines)                                                          | 积分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
@@ -33,15 +33,11 @@ The English version follows.
 
 ## **报名**
 
-1.  使用您的 GitHub 账号在[**这个议题**](https://github.com/railmapgen/railmapgen.github.io/issues/241)下回复以下内容进行报名。只有当所有复选框都被勾选后，报名才视为有效 (将`x`填入`[ ]`中即可勾选)。
-    ```
-    @您的用户名 报名参加“社区审核赢取订阅”活动，并认可以下内容：
+本次活动**无需**报名。您可使用您的 GitHub 账号直接开始进行社区审核。在审核时，我们默认您已同意以下条款：
 
-    - [ ] 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
-    - [ ] 我理解并同意，在提交审核结果后不会再次进行编辑。
-    - [ ] 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
-    ```
-2.  等待 `@wongchito`, `@thekingofcity` 或 `@langonginc` 的回复，以确认您已成功报名。名额有限，先到先得。
+* 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
+* 我理解并同意，在提交审核结果后不会再次进行编辑。
+* 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
 
 ## **审核**
 
@@ -60,9 +56,9 @@ The English version follows.
 
 ## **复核与兑换**
 
-1.  请在**2025年10月7日23点59分（东八区）**前，将您所有审核过的议题链接、审核结果和应得积分整理并提交到 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
+1.  请在**2026年6月30日23点59分（东八区）**前，将您所有审核过的议题链接、审核结果和应得积分整理并提交到 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
 2.  在报告中，请同时列出您希望兑换的奖励，并按优先级排序（每行一个）。我们会根据您的积分余额，从最高优先级的奖励开始发放，并自动跳过积分不足的项目。
-3.  我们会在年底前完成复核，并通过回复告知您奖励的领取方式。
+3.  我们会在2026年底前完成复核，并通过回复告知您奖励的领取方式。
 
 ---
 _地铁线路图工具包团队保留对本次活动的所有权利。_
@@ -71,7 +67,7 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 # 社群審核賺取訂閱
 
-**活動日期:** 即日起 - 2025年8月31日
+**活動日期:** 2025年11月1日 - 2026年5月1日
 
 | 倉庫 (Repo)   | 審核指南 (Guidelines)                                                          | 積分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
@@ -100,15 +96,11 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 ## **報名**
 
-1.  使用閣下的 GitHub 賬戶在[**此議題**](https://github.com/railmapgen/railmapgen.github.io/issues/241)下回覆以下內容以完成報名。僅當所有複選框均被勾選後，報名方視為有效 (將`x`填入`[]`中即可勾選)。
-    ```
-    @您的用戶名 報名參加「社群審核賺取訂閱」活動，並認可以下內容：
+本次活動**無需報名。閣下可使用本人的 GitHub 賬戶直接開始社羣審核。在審核時，我們預設閣下已同意以下條款：
 
-    - [ ] 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
-    - [ ] 我理解並同意，在提交審核結果後不會再次進行編輯。
-    - [ ] 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
-    ```
-2.  等候 `@wongchito`, `@thekingofcity` 或 `@langonginc` 的回覆，以確認閣下已成功報名。名額有限，先到先得。
+* 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
+* 我理解並同意，在提交審核結果後不會再次進行編輯。
+* 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
 
 ## **審核**
 
@@ -127,9 +119,9 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 ## **複核與兌換**
 
-1.  請於**2025年10月7日23點59分（東八區）**前，將您所有審核過的議題連結、審核結果與應得積分整理並提交至 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
+1.  請於**2026年6月30日23點59分（東八區）**前，將您所有審核過的議題連結、審核結果與應得積分整理並提交至 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
 2.  在報告中，請同時列出您希望兌換的獎勵，並按優先級排序（每行一個）。我們會根據您的積分餘額，從最高優先級的獎勵開始發放，並自動跳過積分不足的項目。
-3.  我們將於年底前完成複核，並透過回覆告知您獎勵的領取方式。
+3.  我們將於2026年底前完成複核，並透過回覆告知您獎勵的領取方式。
 
 ---
 _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
@@ -138,7 +130,7 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 
 # Earn Subscriptions Through Community Reviews
 
-**Event date:** Now - 31st August 2025
+**Event date:** 1st November - 1st May 2026
 
 | Repo          | Guidelines                                                                    | Points             |
 |---------------|-------------------------------------------------------------------------------|--------------------|
@@ -167,15 +159,11 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 
 ## **Registration**
 
-1.  Use your GitHub account to reply to [**this issue**](https://github.com/railmapgen/railmapgen.github.io/issues/241) with the following content to register. Your registration is considered valid only when all checkboxes are checked (fill in the `[ ]` with an `x` to check them).
-    ```
-    @your-username I am registering for the 'Earn Subscriptions Through Community Reviews' event and agree to the following:
+There's **no need** to register for this event. You can start Community Review immediately with your GitHub account. When you're reviewing, we assume you've agreed with the terms below:
 
-    - [ ] I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
-    - [ ] I understand and agree that I will not edit my review comment after submission.
-    - [ ] I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
-    ```
-2.  Wait for a reply from `@wongchito`, `@thekingofcity`, or `@langonginc` to confirm your successful registration. Spots are limited and are first-come, first-served.
+* I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
+* I understand and agree that I will not edit my review comment after submission.
+* I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
 
 ## **Reviewing**
 
@@ -194,9 +182,9 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 
 ## **Final Review and Redemption**
 
-1.  Before **October 7th, 2025, 23:59 (UTC+8)**, compile all your reviewed issue links, the results, and the points you should receive into a report and submit it to [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E).
+1.  Before **30th June 2026, 23:59 (UTC+8)**, compile all your reviewed issue links, the results, and the points you should receive into a report and submit it to [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E).
 2.  In your report, also list the rewards you wish to redeem in order of priority (one per line). We will automatically distribute the highest-priority rewards that your point balance can afford, skipping items you have insufficient points for.
-3.  We will complete the final review by the end of the year and will reply with instructions on how to claim your rewards.
+3.  We will complete the final review by the end of 2026 and will reply with instructions on how to claim your rewards.
 
 ---
 _The Rail Map Toolkit team reserves all rights for this event._
