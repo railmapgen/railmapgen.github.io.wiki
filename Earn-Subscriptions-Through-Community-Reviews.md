@@ -56,7 +56,7 @@ The English version follows.
 
 ## **复核与兑换**
 
-1.  请在**2026年6月30日23点59分（东八区）**前，将您所有审核过的议题链接、审核结果和应得积分整理并提交到 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
+1.  请在 **2026年6月30日23点59分（东八区）** 前，将您所有审核过的议题链接、审核结果和应得积分整理并提交到 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
 2.  在报告中，请同时列出您希望兑换的奖励，并按优先级排序（每行一个）。我们会根据您的积分余额，从最高优先级的奖励开始发放，并自动跳过积分不足的项目。
 3.  我们会在2026年底前完成复核，并通过回复告知您奖励的领取方式。
 
@@ -119,7 +119,7 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 ## **複核與兌換**
 
-1.  請於**2026年6月30日23點59分（東八區）**前，將您所有審核過的議題連結、審核結果與應得積分整理並提交至 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
+1.  請於 **2026年6月30日23點59分（東八區）** 前，將您所有審核過的議題連結、審核結果與應得積分整理並提交至 [Community Reviews - Report](https://github.com/railmapgen/railmapgen.github.io/issues/new?assignees=&labels=community-review%2Creport&template=community-review-report.md&title=%5BCommunity+Review%5D+Report+by+%40%3Cyour-github-username%3E)。
 2.  在報告中，請同時列出您希望兌換的獎勵，並按優先級排序（每行一個）。我們會根據您的積分餘額，從最高優先級的獎勵開始發放，並自動跳過積分不足的項目。
 3.  我們將於2026年底前完成複核，並透過回覆告知您獎勵的領取方式。
 
