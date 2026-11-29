@@ -4,13 +4,15 @@ The English version follows.
 
 # 社区审核赢取订阅
 
+> **【2026年11月29日更新】** 我们现已暂停 RMP 画廊（RMP Gallery）的社区审核，恢复时间待定，敬请关注本页面的后续更新。此前已完成且未被认定为无效的画廊审核仍将正常计分。
+
 **活动日期:** 2026年8月1日 - 2026年12月31日
 
 | 仓库 (Repo)   | 审核指南 (Guidelines)                                                          | 积分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
 | Palette       | [审核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)   | 2 分 / 议题 (issue)    |
 | RMG Templates | [审核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 分 / 议题 (issue)    |
-| RMP Gallery   | [审核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)   | 6 分 / 议题 (issue)    |
+| <del>RMP Gallery</del> | <del>[审核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)</del> | <del>6 分 / 议题 (issue)</del> |
 
 *请注意：元数据（Metadata）无效的议题仅计1分。元数据无效包括使用了未列出的参考文献或分类错误等情况。*
 
@@ -28,23 +30,23 @@ The English version follows.
 4.  您可能需要连接至互联网，才能打开拉取请求 (Pull Request) 中的“审核链接”。
 5.  每个议题**需要2个社区审核**。若这两个审核结果存在差异，则需要进行第3个审核。超出限额的审核将不会计入您的积分进度。
 6.  请始终优先审核最早发布的、尚未完成审核的议题。我们遵循“先到先得”的原则，以确保公平和效率。如同一路线/城市的作品已于更早的议题中审核通过（不论贡献者或社区审核），后续的议题：
-    1. 若与更早的已通过议题理由相同（如某城市的新路线开通），则不应予以审核。即使已开始审核，亦不计入积分。
-    1. 若理由不同（如其他更新），则应予以审核。
+  1. 若与更早的已通过议题理由相同（如某城市的新路线开通），则不应予以审核。即使已开始审核，亦不计入积分。
+  1. 若理由不同（如其他更新），则应予以审核。
 
 ## **报名**
 
 本次活动**无需**报名。您可使用您的 GitHub 账号直接开始进行社区审核。在审核时，我们默认您已同意以下条款：
 
-* 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
-* 我理解并同意，在提交审核结果后不会再次进行编辑。
-* 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
+- 我理解并同意，积分没有任何实际价值，仅能用于兑换本活动提供的奖励，不能折换成现金或任何其他物品。
+- 我理解并同意，在提交审核结果后不会再次进行编辑。
+- 我理解并同意，地铁线路图工具包 (Rail Map Toolkit) 核心贡献者对此活动拥有最终解释权。
 
 ## **审核**
 
 1.  您可以在下方链接中找到待审核的议题，或参考各仓库界面中列出的待审核议题列表。
-    * [rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)
-    * [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
-    * [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
+  - <del>[rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)</del>
+  - [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
+  - [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
 2.  只有当一个议题**没有**收到以下任何一位贡献者（`@wongchito`, `@thekingofcity`, `@langonginc`, `@28yfang`, `@linchen1965`, `@Swiftiecott`, `@Windows-Taskmgr`） 的回复时，您才可以进行审核。
 3.  只要一个有效议题的审核数量少于两个，您就可以进行审核并给出审核结果（**通过** 或 **有错误需要修改**）。
 4.  当且仅当一个有效议题已有两个审核结果但结论不一致时，您可以进行第三个审核以解决分歧。
@@ -67,13 +69,15 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 
 # 社群審核賺取訂閱
 
+> **【2026年11月29日更新】** 我們現已暫停 RMP 畫廊（RMP Gallery）的社群審核，重新開放時間待定，敬請關注本頁面的後續更新。此前已完成且未被認定為無效的畫廊審核仍將正常計分。
+
 **活動日期:** 2026年8月1日 - 2026年12月31日
 
 | 倉庫 (Repo)   | 審核指南 (Guidelines)                                                          | 積分 (Points)          |
 |---------------|-------------------------------------------------------------------------------|------------------------|
 | Palette       | [審核指南](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines)   | 2 分 / 議題 (issue)    |
 | RMG Templates | [審核指南](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 分 / 議題 (issue)    |
-| RMP Gallery   | [審核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)   | 6 分 / 議題 (issue)    |
+| <del>RMP Gallery</del> | <del>[審核指南](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)</del> | <del>6 分 / 議題 (issue)</del> |
 
 *請注意：元數據（Metadata）無效的議題僅計1分。元數據無效包括使用了未列出的參考文獻或分類錯誤等情況。*
 
@@ -91,23 +95,23 @@ _地铁线路图工具包团队保留对本次活动的所有权利。_
 4.  閣下可能需要連線至網際網路，才能開啟拉取請求 (Pull Request) 中的「審核連結」。
 5.  每個議題**需要2個社群審核**。若這兩個審核結果存在差異，則需要進行第3個審核。超出限額的審核將不會計入閣下的進度。
 6.  請始終優先審核最早發布、且尚未完成審核的議題。我們遵循「先到先得」的原則，以確保公平。如同一路線/城市的作品已於更早的議題中審核通過（無論貢獻者或社群審核），後續的議題：
-    1. 若與更早的已通過議題理由相同（如某城市的新路線通車），則不應審核。即使已開始審核，亦不計入積分。
-    1. 若理由不同（如其他更新），則應被審核。
+  1. 若與更早的已通過議題理由相同（如某城市的新路線通車），則不應審核。即使已開始審核，亦不計入積分。
+  1. 若理由不同（如其他更新），則應被審核。
 
 ## **報名**
 
 本次活動 **無需** 報名。閣下可使用本人的 GitHub 賬戶直接開始社羣審核。在審核時，我們預設閣下已同意以下條款：
 
-* 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
-* 我理解並同意，在提交審核結果後不會再次進行編輯。
-* 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
+- 我理解並同意，積分沒有任何實際價值，僅能用於兌換本活動提供的獎勵，不能折換成現金或任何其他東西。
+- 我理解並同意，在提交審核結果後不會再次進行編輯。
+- 我理解並同意，地鐵線路圖工具包 (Rail Map Toolkit) 核心貢獻者對此活動擁有完全解釋權。
 
 ## **審核**
 
 1.  閣下可在下方連結中找到待審核的議題，或參考各倉庫介面中列出的待審核議題列表。
-    * [rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)
-    * [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
-    * [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
+  - <del>[rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)</del>
+  - [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
+  - [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
 2.  只有當一個議題**沒有**收到以下任何一位貢獻者（`@wongchito`, `@thekingofcity`, `@langonginc`, `@28yfang`, `@linchen1965`, `@Swiftiecott`, `@Windows-Taskmgr`） 的回覆時，閣下才可以進行審核。
 3.  只要一個有效議題的審核數量少於兩個，閣下就可以進行審核並給出審核結果（**通過** 或 **有錯誤需要修改**）。
 4.  當且僅当一個有效議題已有兩個審核結果但結論不一致時，閣下可以進行第三個審核以解決分歧。
@@ -130,13 +134,15 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 
 # Earn Subscriptions Through Community Reviews
 
+> **[Update - 29th November 2026]** Community reviews for RMP Gallery have been temporarily suspended until further notice. Please stay tuned to this page for future updates on when they will reopen. Previous Gallery reviews that have not been deemed invalid will still count towards your points.
+
 **Event date:** 1st August - 31st December 2026
 
 | Repo          | Guidelines                                                                    | Points             |
 |---------------|-------------------------------------------------------------------------------|--------------------|
 | Palette       | [Review Guidelines](https://github.com/railmapgen/rmg-palette/wiki/Review-Guidelines) | 2 points per issue |
 | RMG Templates | [Review Guidelines](https://github.com/railmapgen/rmg-templates/wiki/Review-Guidelines) | 2 points per issue |
-| RMP Gallery   | [Review Guidelines](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines) | 6 points per issue |
+| <del>RMP Gallery</del> | <del>[Review Guidelines](https://github.com/railmapgen/rmp-gallery/wiki/Review-Guidelines)</del> | <del>6 points per issue</del> |
 
 *Note that issues with invalid metadata will only be worth one point. Invalid metadata includes non-listed references and/or wrong categories.*
 
@@ -154,23 +160,23 @@ _地鐵路綫圖工具組團隊保留對本次活動的所有權利。_
 4.  You may need a connection to the internet to open the 'review link' in the Pull Request.
 5.  Each issue **requires 2 community reviews**. If there are any discrepancies between these two reviews, a third review is required. Any reviews beyond this limit will not count towards your progress.
 6.  Always review the oldest un-reviewed issues first. We operate on a first-come, first-served basis to ensure fairness and efficiency. If a work of a line/city has passed contributor or community review in an earlier issue, for any subsequent issues:
-    1. If the justification is the same as the earlier merged issue (e.g. a new line of a city), these issues should not be reviewed. Even if they are reviewed, they will not count towards your progress.
-    1. If the justification is different (e.g. other updates), these issues should be reviewed.
+  1. If the justification is the same as the earlier merged issue (e.g. a new line of a city), these issues should not be reviewed. Even if they are reviewed, they will not count towards your progress.
+  1. If the justification is different (e.g. other updates), these issues should be reviewed.
 
 ## **Registration**
 
 There's **no need** to register for this event. You can start Community Review immediately with your GitHub account. When you're reviewing, we assume you've agreed with the terms below:
 
-* I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
-* I understand and agree that I will not edit my review comment after submission.
-* I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
+- I understand and agree that the points have no real-world value and can only be used to redeem rewards from this event, and cannot be exchanged for cash or anything else.
+- I understand and agree that I will not edit my review comment after submission.
+- I understand and agree that the core contributors of the Rail Map Toolkit have the full right of interpretation for this event.
 
 ## **Reviewing**
 
 1.  You can find issues awaiting review at the links below, or by checking the lists of pending issues in each repository's interface.
-    * [rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)
-    * [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
-    * [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
+  - <del>[rmp-gallery](https://github.com/railmapgen/rmp-gallery/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Adonation)</del>
+  - [rmg-palette](https://github.com/railmapgen/rmg-palette/issues?q=is%3Aissue+state%3Aopen+label%3Aresources)
+  - [rmg-templates](https://github.com/railmapgen/rmg-templates/issues?q=is%3Aissue+state%3Aopen+label%3Aresources+-label%3Ahold)
 2.  You can only review an issue if it has **not** received a reply from any of the following contributors: `@wongchito`, `@thekingofcity`, `@langonginc`, `@28yfang`, `@linchen1965`, `@Swiftiecott`, `@Windows-Taskmgr`.
 3.  As long as a valid issue has fewer than two reviews from registered users, you can submit a review with a result of **Approved** or **Changes requested**.
 4.  If and only if a valid issue has two conflicting reviews, you may provide a third review to resolve the discrepancy.
