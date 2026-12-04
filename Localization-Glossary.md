@@ -68,7 +68,7 @@
 | 哔哩哔哩 | 嗶哩嗶哩 | Bilibili | Bilibili | Bilibili | — |
 | 维基百科 | 維基百科 | Wikipedia | 百科事典 Wikipedia *(或ウィキペディア)* | 위키백과 | — |
 | GitHub / GitLab | GitHub / GitLab | GitHub / GitLab | GitHub / GitLab | GitHub / GitLab | 注意大小写，禁用 `Github` |
-| PayPal / Visa / Open Collective / Slack / Zulip / Pantone® / Adobe Illustrator / Chrome / Firefox / Safari / Google Analytics | 同左 | 同左 | 同左 | 同左（Visa 卡：`Visa 카드`） | 国际品牌保持官方拼写 |
+| PayPal / Visa / Open Collective / Zulip / Pantone® / Adobe Illustrator / Chrome / Firefox / Safari / Google Analytics | 同左 | 同左 | 同左 | 同左（Visa 卡：`Visa 카드`） | 国际品牌保持官方拼写 |
 
 ---
 
