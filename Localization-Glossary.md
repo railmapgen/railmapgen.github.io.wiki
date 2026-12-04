@@ -1,6 +1,8 @@
 # Rail Map Toolkit 五语本地化术语对照表（Localization Glossary）
 
 > 本页为 Rail Map Toolkit 全系应用（`railmapgen.github.io`、`rmg-translate`、`rmg`、`rmp`、`rma`、`rsg`、`rmg-palette`、`rmg-templates`、`rmp-designer`、`rmp-gallery` 等）的跨仓库五语 UI 术语与产品命名规范。新增或校对翻译时，请严格以本表为准。
+>
+> **维护约定**：**新增术语**只需直接更新本 Wiki 术语表即可；**修改已有术语译法**时，必须同步更新所有相关仓库以保持全系一致。
 
 ---
 
